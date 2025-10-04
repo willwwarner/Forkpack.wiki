@@ -5,4 +5,3 @@
 - [How to install Forkpack](https://github.com/shbozz-commander/Forkpack/wiki/)
 - [How to set up Forkpack Server Edition](https://github.com/shbozz-commander/Forkpack/wiki/)
 - [How to configure Forkpack Server Edition](https://github.com/shbozz-commander/Forkpack/wiki/)
-- More coming sometime
