@@ -1,5 +1,5 @@
 # Setting up Forkpack Server
-1. Download your desired version of Forkpack Server
+1. Download your desired version of [Forkpack Server](https://modrinth.com/modpack/forkpack-server/)
 2. Set up a fabric server that is the same version of Minecraft as the Forkpak you downloaded ([windows](https://wiki.fabricmc.net/player:tutorials:server:windows) / [linux](https://wiki.fabricmc.net/player:tutorials:install_server))
 3. Rename the `Forkpack Server*.mrpack` to a .zip file, and extract the .zip
 4. Open the new folder and then `overrides/includedmods`
