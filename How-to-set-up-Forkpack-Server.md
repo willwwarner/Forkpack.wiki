@@ -5,7 +5,7 @@
 4. Rename the `Forkpack Server.mrpack` that you downloaded to a `.zip` file, and extract the `.zip`
 5. Open the newly extracted folder and then `overrides` inside it
 6. Copy all the mods (`.jar`) in `includedmods` to the `mods` folder in your server
-7. Copy all the datapacks (`.zip`) in `includeddatapacks' to the `datapacks` folder in your server
+7. Copy all the datapacks (`.zip`) in `includeddatapacks` to the `datapacks` folder in your server
 
 # Setting up Forkpack Server (1.0)
 1. Download your desired version of [Forkpack Server](https://modrinth.com/modpack/forkpack-server/)
